@@ -1,1 +1,1 @@
-Welcome to the bubble-gun wiki!
+![Bubble Gun](https://github.com/remarkablegames/bubble-gun/blob/master/public/images/cover.png)
