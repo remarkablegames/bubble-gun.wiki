@@ -13,5 +13,5 @@ You're a bubble shooter and you get stronger as you defeat more enemies and upgr
 
 # Secondary Mechanics
 
-- Enemy in a bubble can fall down the drain.
+- Enemies in a bubble can fall down the drain.
 - Upgrade the player/weapon after killing enemies.
