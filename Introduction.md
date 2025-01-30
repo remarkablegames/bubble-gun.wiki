@@ -14,7 +14,7 @@
 
 # Player Experience
 
-The player will defeat enemies by moving around and shooting them. As time passes, the enemies increase and get harder to defeat. With some luck, the player will have to choose the right upgrades to continue survivng.
+The player will defeat enemies by moving around and shooting them. As time passes, the enemies increase and get harder to defeat. With some luck, the player will have to choose the right upgrades to continue surviving.
 
 # Platform
 
