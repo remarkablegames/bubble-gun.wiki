@@ -8,10 +8,10 @@ You're a bubble shooter and you get stronger as you defeat more enemies and upgr
 
 # Primary Mechanics
 
-- Player moves with WASD or arrow keys
-- Shoot bubble with left click
-- Upgrade the player/weapon after killing enemies
+- Player moves with WASD or arrow keys.
+- Shoot a bubble with the left-click.
+- Upgrade the player/weapon after killing enemies.
 
 # Secondary Mechanics
 
-- Enemy in a bubble can fall down the drain
+- Enemy in a bubble can fall down the drain.
